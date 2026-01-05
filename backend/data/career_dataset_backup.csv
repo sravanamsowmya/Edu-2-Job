@@ -1,0 +1,201 @@
+degree,specialization,skills,certifications,cgpa,graduation_year,job_role
+BBA,CSE,"power bi, excel","power bi, excel",6.1,2020,Data Analyst
+BBA,CSE,"java, aws","java, aws",8.57,2022,Cloud Engineer
+B.Tech,CSE,"java, python, cloud, power bi","java, python, cloud, power bi",6.36,2019,Cloud Engineer
+BBA,AI,"azure, java","azure, java",8.67,2021,Cloud Engineer
+MBA,DS,"statistics, aws","statistics, aws",9.3,2024,Cloud Engineer
+MBA,EEE,"sql, statistics, aws","sql, statistics, aws",6.59,2024,Cloud Engineer
+B.Tech,EEE,"python, azure, cloud","python, azure, cloud",9.22,2022,Cloud Engineer
+B.Tech,MECH,"java, ai, statistics, power bi","java, ai, statistics, power bi",6.3,2020,Data Analyst
+BBA,CSE,"sql, power bi, statistics","sql, power bi, statistics",6.17,2019,Data Analyst
+MBA,EEE,"excel, ai, c++","excel, ai, c++",7.72,2024,Data Analyst
+B.Tech,AI,"sql, java, excel, cloud","sql, java, excel, cloud",7.01,2023,Cloud Engineer
+BBA,ECE,"c++, cloud, power bi","c++, cloud, power bi",6.62,2021,Cloud Engineer
+BBA,EEE,"power bi, python","power bi, python",9.2,2024,Data Analyst
+MBA,MECH,"statistics, ai, power bi, azure","statistics, ai, power bi, azure",7.02,2019,Cloud Engineer
+MBA,AI,"power bi, cloud","power bi, cloud",7.74,2020,Cloud Engineer
+BBA,EEE,"aws, ai, power bi, excel","aws, ai, power bi, excel",8.84,2021,ML Engineer
+BBA,MECH,"excel, c++","excel, c++",6.35,2018,Data Analyst
+B.Tech,DS,"aws, statistics","aws, statistics",8.59,2022,Cloud Engineer
+BBA,MECH,"c++, sql","c++, sql",8.01,2022,Data Analyst
+BBA,IT,"ai, sql, ml, aws","ai, sql, ml, aws",8.85,2024,ML Engineer
+B.Tech,MECH,"ml, cloud, excel, c++","ml, cloud, excel, c++",6.01,2023,Cloud Engineer
+B.Tech,DS,"cloud, java, power bi, excel","cloud, java, power bi, excel",8.38,2024,Cloud Engineer
+MBA,DS,"python, java, ai, azure","python, java, ai, azure",6.61,2024,Cloud Engineer
+B.Tech,CSE,"power bi, python, statistics","power bi, python, statistics",9.53,2024,Data Analyst
+BBA,CSE,"cloud, excel","cloud, excel",6.33,2021,Cloud Engineer
+B.Tech,AI,"ml, cloud","ml, cloud",7.81,2022,Cloud Engineer
+BBA,MECH,"statistics, power bi, ml, aws","statistics, power bi, ml, aws",9.66,2022,ML Engineer
+BBA,AI,"sql, power bi, c++","sql, power bi, c++",7.42,2022,Data Analyst
+B.Tech,EEE,"java, power bi","java, power bi",6.08,2022,Data Analyst
+B.Tech,CSE,"sql, python","sql, python",8.69,2018,Data Analyst
+MBA,CSE,"azure, power bi, cloud, excel","azure, power bi, cloud, excel",7.95,2020,Cloud Engineer
+BBA,IT,"aws, power bi, sql","aws, power bi, sql",8.19,2019,Cloud Engineer
+B.Tech,AI,"azure, python, sql","azure, python, sql",7.64,2021,Cloud Engineer
+B.Tech,MECH,"power bi, statistics","power bi, statistics",8.77,2024,Data Analyst
+B.Tech,IT,"ml, azure","ml, azure",7.7,2021,Cloud Engineer
+B.Tech,DS,"sql, python, cloud, c++","sql, python, cloud, c++",9.51,2021,Cloud Engineer
+B.Tech,DS,"azure, statistics, power bi","azure, statistics, power bi",9.23,2019,Cloud Engineer
+MBA,CSE,"ml, azure, statistics","ml, azure, statistics",6.63,2018,Cloud Engineer
+MBA,AI,"c++, azure, excel, power bi","c++, azure, excel, power bi",9.64,2024,Cloud Engineer
+MBA,ECE,"cloud, python, ai, c++","cloud, python, ai, c++",9.68,2022,ML Engineer
+B.Tech,IT,"excel, python, cloud, sql","excel, python, cloud, sql",7.81,2024,Cloud Engineer
+B.Tech,CSE,"aws, sql","aws, sql",8.26,2023,Cloud Engineer
+BBA,ECE,"sql, aws, java, cloud","sql, aws, java, cloud",8.2,2018,Cloud Engineer
+MBA,EEE,"power bi, ml, aws","power bi, ml, aws",6.78,2023,Cloud Engineer
+B.Tech,AI,"sql, python, azure","sql, python, azure",8.45,2021,Cloud Engineer
+BBA,IT,"power bi, cloud, ml, excel","power bi, cloud, ml, excel",9.79,2018,ML Engineer
+MBA,CSE,"excel, azure, cloud","excel, azure, cloud",9.34,2020,Cloud Engineer
+BBA,EEE,"cloud, python, statistics, ml","cloud, python, statistics, ml",8.32,2024,ML Engineer
+BBA,CSE,"sql, statistics, cloud","sql, statistics, cloud",9.57,2019,Cloud Engineer
+B.Tech,EEE,"ai, power bi, ml, cloud","ai, power bi, ml, cloud",7.07,2019,Cloud Engineer
+MBA,EEE,"sql, c++","sql, c++",9.44,2024,Data Analyst
+MBA,DS,"excel, c++, ml","excel, c++, ml",7.05,2018,Data Analyst
+B.Tech,AI,"cloud, python, sql","cloud, python, sql",7.68,2023,Cloud Engineer
+B.Tech,AI,"ai, java","ai, java",9.43,2022,ML Engineer
+BBA,ECE,"ai, python, statistics","ai, python, statistics",7.63,2018,Software Developer
+B.Tech,AI,"cloud, aws, java","cloud, aws, java",6.95,2018,Cloud Engineer
+BBA,ECE,"excel, aws","excel, aws",9.52,2019,Cloud Engineer
+B.Tech,ECE,"c++, power bi, ml","c++, power bi, ml",8.8,2020,ML Engineer
+B.Tech,DS,"azure, power bi","azure, power bi",8.66,2021,Cloud Engineer
+B.Tech,DS,"power bi, statistics, python","power bi, statistics, python",9.49,2020,Data Analyst
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+BBA,IT,"ai, python, sql, ml","ai, python, sql, ml",7.52,2024,Data Analyst
+B.Tech,IT,"sql, java","sql, java",9.66,2020,Data Analyst
+MBA,EEE,"java, cloud, sql","java, cloud, sql",8.77,2020,Cloud Engineer
+MBA,IT,"aws, python, cloud, java","aws, python, cloud, java",6.72,2018,Cloud Engineer
+BBA,AI,"power bi, ai, aws, sql","power bi, ai, aws, sql",9.57,2023,ML Engineer
+BBA,EEE,"statistics, ml","statistics, ml",8.37,2023,ML Engineer
+BBA,EEE,"statistics, ml, cloud","statistics, ml, cloud",8.53,2020,ML Engineer
+B.Tech,ECE,"statistics, excel, java, ml","statistics, excel, java, ml",7.6,2021,Data Analyst
+MBA,IT,"power bi, aws, java","power bi, aws, java",9.17,2020,Cloud Engineer
+BBA,AI,"c++, power bi, cloud","c++, power bi, cloud",7.22,2021,Cloud Engineer
+MBA,DS,"excel, c++, sql, ml","excel, c++, sql, ml",9.42,2024,ML Engineer
+BBA,AI,"power bi, c++","power bi, c++",8.41,2020,Data Analyst
+MBA,ECE,"python, power bi","python, power bi",9.06,2019,Data Analyst
+MBA,IT,"aws, c++, java","aws, c++, java",9.23,2018,Cloud Engineer
+B.Tech,AI,"power bi, excel, python","power bi, excel, python",8.65,2021,Data Analyst
+B.Tech,DS,"cloud, azure, python, statistics","cloud, azure, python, statistics",7.62,2019,Cloud Engineer
+B.Tech,DS,"c++, cloud, statistics","c++, cloud, statistics",6.46,2019,Cloud Engineer
+BBA,EEE,"statistics, cloud, aws, c++","statistics, cloud, aws, c++",9.61,2021,Cloud Engineer
+MBA,ECE,"ml, power bi, statistics","ml, power bi, statistics",8.83,2021,ML Engineer
+BBA,MECH,"sql, ml, power bi","sql, ml, power bi",8.38,2020,ML Engineer
+MBA,EEE,"excel, statistics","excel, statistics",7.21,2022,Data Analyst
+B.Tech,MECH,"sql, aws","sql, aws",8.64,2023,Cloud Engineer
+MBA,EEE,"power bi, aws","power bi, aws",8.06,2021,Cloud Engineer
+MBA,DS,"java, aws","java, aws",8.22,2023,Cloud Engineer
+MBA,CSE,"aws, cloud, c++","aws, cloud, c++",9.58,2020,Cloud Engineer
+BBA,ECE,"azure, python, aws","azure, python, aws",7.86,2020,Cloud Engineer
+MBA,AI,"excel, azure, statistics, cloud","excel, azure, statistics, cloud",8.58,2021,Cloud Engineer
+B.Tech,MECH,"sql, c++","sql, c++",8.25,2023,Data Analyst
+MBA,ECE,"ml, aws","ml, aws",9.29,2019,ML Engineer
+MBA,ECE,"ml, aws, statistics","ml, aws, statistics",7.73,2020,Cloud Engineer
+B.Tech,MECH,"ai, power bi","ai, power bi",6.07,2022,Data Analyst
+BBA,CSE,"python, power bi","python, power bi",8.97,2023,Data Analyst
+B.Tech,DS,"excel, azure","excel, azure",6.08,2019,Cloud Engineer
+BBA,CSE,"statistics, ml, ai","statistics, ml, ai",8.14,2019,ML Engineer
+B.Tech,IT,"sql, excel, ml, statistics","sql, excel, ml, statistics",8.31,2023,ML Engineer
+BBA,CSE,"aws, statistics, power bi, sql","aws, statistics, power bi, sql",9.53,2022,Cloud Engineer
+BBA,AI,"statistics, ml","statistics, ml",9.16,2019,ML Engineer
+BBA,IT,"python, ai, cloud, aws","python, ai, cloud, aws",9.06,2024,ML Engineer
+BBA,EEE,"python, aws, azure","python, aws, azure",6.26,2023,Cloud Engineer
+B.Tech,MECH,"statistics, excel, aws","statistics, excel, aws",9.65,2023,Cloud Engineer
+B.Tech,AI,"java, cloud, azure","java, cloud, azure",7.98,2023,Cloud Engineer
+MBA,MECH,"ai, power bi, sql","ai, power bi, sql",9.14,2022,ML Engineer
+MBA,MECH,"java, c++, aws, ai","java, c++, aws, ai",6.93,2021,Cloud Engineer
+B.Tech,MECH,"power bi, ai, ml","power bi, ai, ml",9.23,2019,ML Engineer
+MBA,EEE,"cloud, python, statistics","cloud, python, statistics",9.35,2023,Cloud Engineer
+B.Tech,CSE,"cloud, power bi, azure","cloud, power bi, azure",6.92,2021,Cloud Engineer
+BBA,AI,"sql, ml","sql, ml",7.87,2024,Data Analyst
+B.Tech,MECH,"java, ai, azure, cloud","java, ai, azure, cloud",8.63,2020,ML Engineer
+BBA,EEE,"ai, statistics, azure, ml","ai, statistics, azure, ml",7.62,2023,Cloud Engineer
+MBA,EEE,"ai, sql","ai, sql",6.88,2023,Data Analyst
+BBA,IT,"power bi, statistics","power bi, statistics",9.61,2023,Data Analyst
+BBA,MECH,"java, ml, sql, power bi","java, ml, sql, power bi",7.05,2022,Data Analyst
+MBA,ECE,"statistics, cloud","statistics, cloud",7.37,2020,Cloud Engineer
+B.Tech,EEE,"ml, excel, azure, sql","ml, excel, azure, sql",6.17,2018,Cloud Engineer
+B.Tech,IT,"ai, excel, python","ai, excel, python",7.08,2021,Data Analyst
+MBA,DS,"aws, azure","aws, azure",7.82,2024,Cloud Engineer
+B.Tech,IT,"excel, java","excel, java",8.39,2018,Data Analyst
+MBA,CSE,"aws, java, c++, power bi","aws, java, c++, power bi",9.78,2018,Cloud Engineer
+BBA,MECH,"java, aws, ml","java, aws, ml",7.71,2021,Cloud Engineer
+BBA,IT,"power bi, c++","power bi, c++",6.23,2023,Data Analyst
+B.Tech,EEE,"excel, cloud","excel, cloud",8.51,2019,Cloud Engineer
+B.Tech,ECE,"java, azure, ml, python","java, azure, ml, python",6.01,2021,Cloud Engineer
+B.Tech,EEE,"sql, c++, power bi","sql, c++, power bi",8.69,2023,Data Analyst
+MBA,DS,"power bi, aws, sql, cloud","power bi, aws, sql, cloud",9.01,2022,Cloud Engineer
+B.Tech,AI,"sql, python","sql, python",6.57,2020,Data Analyst
+B.Tech,DS,"ml, azure, sql, c++","ml, azure, sql, c++",7.17,2023,Cloud Engineer
+BBA,EEE,"cloud, azure, c++, sql","cloud, azure, c++, sql",8.66,2020,Cloud Engineer
+BBA,CSE,"java, ml, python","java, ml, python",9.38,2023,ML Engineer
+B.Tech,ECE,"java, python, ml, c++","java, python, ml, c++",9.66,2024,ML Engineer
+B.Tech,MECH,"excel, java, aws","excel, java, aws",7.97,2021,Cloud Engineer
+BBA,DS,"ai, aws, statistics","ai, aws, statistics",7.87,2018,Cloud Engineer
+MBA,AI,"aws, azure, ml","aws, azure, ml",6.4,2019,Cloud Engineer
+BBA,MECH,"azure, sql","azure, sql",9.09,2022,Cloud Engineer
+MBA,EEE,"cloud, python, statistics","cloud, python, statistics",7.23,2024,Cloud Engineer
+MBA,MECH,"java, azure, c++","java, azure, c++",6.21,2022,Cloud Engineer
+B.Tech,ECE,"azure, statistics, sql","azure, statistics, sql",7.01,2019,Cloud Engineer
+B.Tech,AI,"excel, ml, cloud, python","excel, ml, cloud, python",8.31,2019,ML Engineer
+BBA,MECH,"azure, sql","azure, sql",6.35,2024,Cloud Engineer
+BBA,DS,"cloud, ml, aws","cloud, ml, aws",6.59,2023,Cloud Engineer
+MBA,MECH,"aws, power bi","aws, power bi",6.93,2022,Cloud Engineer
+BBA,IT,"ml, aws","ml, aws",8.84,2019,ML Engineer
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+BBA,IT,"azure, cloud","azure, cloud",9.8,2021,Cloud Engineer
+MBA,EEE,"aws, azure, ai, power bi","aws, azure, ai, power bi",7.26,2024,Cloud Engineer
+BBA,ECE,"python, ai, azure","python, ai, azure",8.17,2019,ML Engineer
+BBA,DS,"excel, azure, python, statistics","excel, azure, python, statistics",7.45,2023,Cloud Engineer
+BBA,IT,"sql, cloud, azure","sql, cloud, azure",7.26,2018,Cloud Engineer
+B.Tech,AI,"excel, sql, azure, ml","excel, sql, azure, ml",6.55,2024,Cloud Engineer
+MBA,IT,"ai, c++","ai, c++",8.63,2023,ML Engineer
+BBA,MECH,"azure, cloud, python, sql","azure, cloud, python, sql",9.63,2023,Cloud Engineer
+B.Tech,AI,"statistics, sql","statistics, sql",8.6,2020,Data Analyst
+MBA,CSE,"azure, excel","azure, excel",8.89,2023,Cloud Engineer
+BBA,EEE,"python, ml, ai","python, ml, ai",9.43,2018,ML Engineer
+MBA,MECH,"java, c++, excel","java, c++, excel",6.55,2022,Data Analyst
+B.Tech,ECE,"java, c++, power bi","java, c++, power bi",6.3,2024,Data Analyst
+MBA,IT,"ml, azure, statistics, python","ml, azure, statistics, python",6.54,2021,Cloud Engineer
+MBA,EEE,"azure, ai","azure, ai",8.57,2019,ML Engineer
+BBA,EEE,"ml, azure, statistics, power bi","ml, azure, statistics, power bi",8.43,2021,ML Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+MBA,AI,"aws, ml, python, java","aws, ml, python, java",7.12,2024,Cloud Engineer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,AI,"statistics, c++, excel, sql","statistics, c++, excel, sql",6.72,2020,Data Analyst
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+BBA,ECE,"statistics, aws, excel","statistics, aws, excel",6.34,2020,Cloud Engineer
+B.Tech,ECE,"cloud, ml, excel, c++","cloud, ml, excel, c++",8.99,2020,ML Engineer
+MBA,DS,"sql, azure, statistics","sql, azure, statistics",7.12,2024,Cloud Engineer
+B.Tech,DS,"statistics, c++, aws, cloud","statistics, c++, aws, cloud",9.67,2024,Cloud Engineer
+MBA,CSE,"cloud, sql, azure","cloud, sql, azure",9.0,2018,Cloud Engineer
+MBA,AI,"aws, c++, ai, sql","aws, c++, ai, sql",8.85,2020,ML Engineer
+BBA,ECE,"ai, java, power bi, sql","ai, java, power bi, sql",7.79,2022,Data Analyst
+BBA,DS,"c++, aws, sql","c++, aws, sql",7.76,2023,Cloud Engineer
+B.Tech,CSE,"sql, statistics, power bi","sql, statistics, power bi",9.6,2020,Data Analyst
+BBA,ECE,"statistics, cloud, aws, excel","statistics, cloud, aws, excel",7.48,2020,Cloud Engineer
+MBA,AI,"aws, ml, python, ai","aws, ml, python, ai",6.38,2021,Cloud Engineer
+B.Tech,MECH,"sql, c++, ai","sql, c++, ai",7.69,2019,Data Analyst
+BBA,AI,"power bi, sql, azure","power bi, sql, azure",7.36,2021,Cloud Engineer
+B.Tech,AI,"python, statistics, ai, power bi","python, statistics, ai, power bi",6.81,2023,Data Analyst
+B.Tech,DS,"power bi, java, statistics, c++","power bi, java, statistics, c++",8.15,2018,Data Analyst
+MBA,DS,"ml, excel","ml, excel",6.56,2022,Data Analyst
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+B.Tech,ECE,"aws, cloud, sql, java","aws, cloud, sql, java",7.01,2019,Cloud Engineer
+MBA,MECH,"sql, azure, cloud, power bi","sql, azure, cloud, power bi",8.96,2022,Cloud Engineer
+BBA,CSE,"cloud, ml, azure, python","cloud, ml, azure, python",8.76,2024,ML Engineer
+B.Tech,MECH,"sql, azure, c++, statistics","sql, azure, c++, statistics",9.22,2021,Cloud Engineer
+B.Tech,EEE,"ml, java","ml, java",8.31,2018,ML Engineer
+BBA,IT,"java, cloud, ml","java, cloud, ml",8.08,2020,ML Engineer
+MBA,IT,"sql, c++, cloud, power bi","sql, c++, cloud, power bi",8.3,2018,Cloud Engineer
+MBA,MECH,"azure, aws, c++","azure, aws, c++",9.37,2021,Cloud Engineer
+BBA,CSE,"ml, ai, excel, azure","ml, ai, excel, azure",7.19,2020,Cloud Engineer
+B.Tech,CSE,"sql, ai, excel","sql, ai, excel",9.16,2018,ML Engineer
+BBA,CSE,"ai, c++, sql, aws","ai, c++, sql, aws",8.23,2022,ML Engineer
+MBA,DS,"statistics, python, ml","statistics, python, ml",8.53,2024,ML Engineer
+BBA,EEE,"power bi, excel, azure, statistics","power bi, excel, azure, statistics",7.34,2022,Cloud Engineer
+B.Tech,EEE,"ml, java","ml, java",9.21,2020,ML Engineer
+B.Tech,DS,"java, c++, cloud, python","java, c++, cloud, python",7.63,2022,Cloud Engineer
+BBA,AI,"excel, ml","excel, ml",9.15,2020,ML Engineer
+BBA,DS,"python, excel, c++","python, excel, c++",7.17,2020,Data Analyst
+BBA,AI,"c++, python, sql, cloud","c++, python, sql, cloud",7.52,2019,Cloud Engineer

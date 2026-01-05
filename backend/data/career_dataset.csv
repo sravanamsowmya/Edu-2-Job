@@ -1,0 +1,841 @@
+degree,specialization,skills,certifications,cgpa,graduation_year,job_role
+BBA,AI,"Flutter, Android, iOS",Azure,7.89,2020,Mobile App Developer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+B.Tech,IT,"Deep Learning, TensorFlow, Python",Google,9.66,2020,AI Engineer
+BBA,MECH,"React, Node.js, MongoDB, SQL",Azure,8.01,2022,Full Stack Developer
+MBA,EEE,"Java, Spring, SQL, APIs",None,7.72,2024,Backend Engineer
+BBA,ECE,"Networking, Security, Linux, Python",Azure,7.51,2020,Cyber Security Analyst
+MBA,EEE,"React, Node.js, MongoDB, SQL",Azure,7.21,2022,Full Stack Developer
+B.Tech,DS,"power bi, java, statistics, c++","power bi, java, statistics, c++",8.15,2018,Data Analyst
+B.Tech,AI,"AWS, Docker, Kubernetes, Linux",None,8.6,2020,DevOps Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",None,7.6,2021,Full Stack Developer
+B.Tech,CSE,"AWS, Docker, Kubernetes, Linux",AWS,7.36,2024,DevOps Engineer
+B.Tech,AI,"Networking, Security, Linux, Python",AWS,8.31,2019,Cyber Security Analyst
+BBA,MECH,"Networking, Security, Linux, Python",AWS,8.01,2022,Cyber Security Analyst
+B.Tech,AI,"Java, Spring, SQL, APIs",None,6.95,2018,Backend Engineer
+B.Tech,ECE,"Flutter, Android, iOS",Google,9.66,2024,Mobile App Developer
+B.Tech,ECE,"aws, cloud, sql, java","aws, cloud, sql, java",7.01,2019,Cloud Engineer
+BBA,IT,"Deep Learning, TensorFlow, Python",None,6.23,2023,AI Engineer
+BBA,MECH,"azure, sql","azure, sql",9.09,2022,Cloud Engineer
+BBA,ECE,"Java, Spring, SQL, APIs",Google,6.62,2021,Backend Engineer
+MBA,EEE,"HTML, CSS, JavaScript, React",Azure,6.78,2023,Frontend Engineer
+BBA,MECH,"Flutter, Android, iOS",Azure,8.01,2022,Mobile App Developer
+B.Tech,EEE,"ai, power bi, ml, cloud","ai, power bi, ml, cloud",7.07,2019,Cloud Engineer
+B.Tech,DS,"c++, cloud, statistics","c++, cloud, statistics",6.46,2019,Cloud Engineer
+MBA,IT,"sql, c++, cloud, power bi","sql, c++, cloud, power bi",8.3,2018,Cloud Engineer
+MBA,EEE,"Testing, Selenium, Automation",None,7.21,2022,QA Engineer
+BBA,AI,"Networking, Security, Linux, Python",Azure,7.89,2020,Cyber Security Analyst
+B.Tech,MECH,"Excel, SQL, Power BI, Analytics",Azure,8.63,2020,Business Analyst
+B.Tech,AI,"Networking, Security, Linux, Python",AWS,8.31,2019,Cyber Security Analyst
+BBA,IT,"Excel, SQL, Power BI, Analytics",Google,8.08,2020,Business Analyst
+B.Tech,EEE,"Networking, Security, Linux, Python",Google,8.69,2023,Cyber Security Analyst
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+B.Tech,ECE,"Java, Spring, SQL, APIs",AWS,7.6,2021,Backend Engineer
+B.Tech,EEE,"ml, java","ml, java",8.31,2018,ML Engineer
+B.Tech,IT,"Java, Spring, SQL, APIs",AWS,6.95,2019,Backend Engineer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",AWS,8.99,2020,Frontend Engineer
+B.Tech,EEE,"HTML, CSS, JavaScript, React",AWS,9.21,2020,Frontend Engineer
+BBA,CSE,"power bi, excel","power bi, excel",6.1,2020,Data Analyst
+BBA,AI,"power bi, c++","power bi, c++",8.41,2020,Data Analyst
+B.Tech,ECE,"java, azure, ml, python","java, azure, ml, python",6.01,2021,Cloud Engineer
+MBA,EEE,"Python, Pandas, Statistics, ML",AWS,7.21,2022,Data Scientist
+B.Tech,ECE,"c++, power bi, ml","c++, power bi, ml",8.8,2020,ML Engineer
+MBA,DS,"statistics, python, ml","statistics, python, ml",8.53,2024,ML Engineer
+BBA,CSE,"Java, Spring, SQL, APIs",Azure,8.57,2022,Backend Engineer
+B.Tech,DS,"Python, Pandas, Statistics, ML",AWS,8.15,2018,Data Scientist
+B.Tech,MECH,"java, ai, azure, cloud","java, ai, azure, cloud",8.63,2020,ML Engineer
+MBA,EEE,"AWS, Docker, Kubernetes, Linux",AWS,7.21,2022,DevOps Engineer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",None,6.3,2024,AI Engineer
+BBA,MECH,"java, ml, sql, power bi","java, ml, sql, power bi",7.05,2022,Data Analyst
+B.Tech,EEE,"ml, java","ml, java",9.21,2020,ML Engineer
+B.Tech,AI,"React, Node.js, MongoDB, SQL",None,6.95,2018,Full Stack Developer
+MBA,DS,"Networking, Security, Linux, Python",AWS,7.84,2019,Cyber Security Analyst
+BBA,MECH,"Testing, Selenium, Automation",Azure,9.63,2023,QA Engineer
+B.Tech,EEE,"Flutter, Android, iOS",Google,9.21,2020,Mobile App Developer
+BBA,ECE,"React, Node.js, MongoDB, SQL",None,7.51,2020,Full Stack Developer
+BBA,EEE,"HTML, CSS, JavaScript, React",Azure,8.43,2021,Frontend Engineer
+BBA,CSE,"statistics, ml, ai","statistics, ml, ai",8.14,2019,ML Engineer
+BBA,IT,"AWS, Docker, Kubernetes, Linux",Google,9.8,2021,DevOps Engineer
+MBA,AI,"aws, ml, python, java","aws, ml, python, java",7.12,2024,Cloud Engineer
+MBA,DS,"Python, Pandas, Statistics, ML",AWS,7.84,2019,Data Scientist
+MBA,DS,"React, Node.js, MongoDB, SQL",AWS,7.84,2019,Full Stack Developer
+MBA,EEE,"Java, Spring, SQL, APIs",None,7.21,2022,Backend Engineer
+BBA,ECE,"ai, python, statistics","ai, python, statistics",7.63,2018,Software Developer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+MBA,MECH,"React, Node.js, MongoDB, SQL",None,6.55,2022,Full Stack Developer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",Azure,9.66,2024,Data Scientist
+BBA,ECE,"Excel, SQL, Power BI, Analytics",Azure,7.51,2020,Business Analyst
+MBA,ECE,"python, power bi","python, power bi",9.06,2019,Data Analyst
+BBA,CSE,"Networking, Security, Linux, Python",Google,8.57,2022,Cyber Security Analyst
+BBA,AI,"Excel, SQL, Power BI, Analytics",Google,7.89,2020,Business Analyst
+B.Tech,IT,"Testing, Selenium, Automation",Azure,9.66,2020,QA Engineer
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",None,8.99,2020,DevOps Engineer
+B.Tech,CSE,"power bi, python, statistics","power bi, python, statistics",9.53,2024,Data Analyst
+MBA,MECH,"Deep Learning, TensorFlow, Python",AWS,6.55,2022,AI Engineer
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+BBA,EEE,"statistics, ml, cloud","statistics, ml, cloud",8.53,2020,ML Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",Azure,7.01,2019,Full Stack Developer
+B.Tech,AI,"HTML, CSS, JavaScript, React",Azure,8.31,2019,Frontend Engineer
+B.Tech,AI,"java, cloud, azure","java, cloud, azure",7.98,2023,Cloud Engineer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+BBA,IT,"Deep Learning, TensorFlow, Python",None,8.19,2019,AI Engineer
+BBA,AI,"Deep Learning, TensorFlow, Python",Google,6.15,2024,AI Engineer
+MBA,EEE,"Flutter, Android, iOS",AWS,6.78,2023,Mobile App Developer
+BBA,AI,"AWS, Docker, Kubernetes, Linux",Google,7.89,2020,DevOps Engineer
+BBA,MECH,"HTML, CSS, JavaScript, React",None,9.63,2023,Frontend Engineer
+BBA,IT,"Testing, Selenium, Automation",Google,6.23,2023,QA Engineer
+MBA,DS,"AWS, Docker, Kubernetes, Linux",AWS,7.84,2019,DevOps Engineer
+BBA,IT,"AWS, Docker, Kubernetes, Linux",None,8.19,2019,DevOps Engineer
+MBA,MECH,"Java, Spring, SQL, APIs",None,6.55,2022,Backend Engineer
+B.Tech,EEE,"Java, Spring, SQL, APIs",AWS,9.21,2020,Backend Engineer
+BBA,ECE,"Java, Spring, SQL, APIs",Azure,7.51,2020,Backend Engineer
+BBA,IT,"ml, aws","ml, aws",8.84,2019,ML Engineer
+BBA,CSE,"HTML, CSS, JavaScript, React",AWS,8.57,2022,Frontend Engineer
+B.Tech,IT,"Flutter, Android, iOS",None,6.95,2019,Mobile App Developer
+MBA,EEE,"aws, azure, ai, power bi","aws, azure, ai, power bi",7.26,2024,Cloud Engineer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+B.Tech,EEE,"Testing, Selenium, Automation",None,8.69,2023,QA Engineer
+B.Tech,MECH,"Networking, Security, Linux, Python",None,6.07,2022,Cyber Security Analyst
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+BBA,IT,"AWS, Docker, Kubernetes, Linux",Google,8.08,2020,DevOps Engineer
+BBA,MECH,"Testing, Selenium, Automation",Azure,7.05,2022,QA Engineer
+BBA,IT,"Networking, Security, Linux, Python",None,8.08,2020,Cyber Security Analyst
+B.Tech,CSE,"sql, statistics, power bi","sql, statistics, power bi",9.6,2020,Data Analyst
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+B.Tech,MECH,"power bi, ai, ml","power bi, ai, ml",9.23,2019,ML Engineer
+BBA,AI,"Testing, Selenium, Automation",Google,7.89,2020,QA Engineer
+B.Tech,AI,"Deep Learning, TensorFlow, Python",Google,6.95,2018,AI Engineer
+BBA,CSE,"Deep Learning, TensorFlow, Python",None,8.57,2022,AI Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+MBA,ECE,"ml, aws","ml, aws",9.29,2019,ML Engineer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",Azure,7.6,2021,Data Scientist
+BBA,IT,"power bi, cloud, ml, excel","power bi, cloud, ml, excel",9.79,2018,ML Engineer
+BBA,AI,"Java, Spring, SQL, APIs",AWS,7.89,2020,Backend Engineer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+MBA,MECH,"Java, Spring, SQL, APIs",None,6.93,2022,Backend Engineer
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",None,8.69,2023,DevOps Engineer
+MBA,AI,"Flutter, Android, iOS",Google,8.85,2020,Mobile App Developer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",AWS,6.3,2024,DevOps Engineer
+B.Tech,CSE,"React, Node.js, MongoDB, SQL",None,7.36,2024,Full Stack Developer
+B.Tech,IT,"AWS, Docker, Kubernetes, Linux",Azure,9.66,2020,DevOps Engineer
+BBA,MECH,"AWS, Docker, Kubernetes, Linux",Google,8.01,2022,DevOps Engineer
+B.Tech,MECH,"Java, Spring, SQL, APIs",Azure,6.07,2022,Backend Engineer
+BBA,MECH,"Deep Learning, TensorFlow, Python",Google,8.01,2022,AI Engineer
+BBA,AI,"Excel, SQL, Power BI, Analytics",AWS,9.57,2023,Business Analyst
+B.Tech,EEE,"Java, Spring, SQL, APIs",None,9.21,2020,Backend Engineer
+B.Tech,AI,"sql, python","sql, python",6.57,2020,Data Analyst
+BBA,EEE,"HTML, CSS, JavaScript, React",Google,6.26,2023,Frontend Engineer
+MBA,EEE,"power bi, aws","power bi, aws",8.06,2021,Cloud Engineer
+BBA,AI,"Testing, Selenium, Automation",AWS,7.89,2020,QA Engineer
+BBA,ECE,"ai, java, power bi, sql","ai, java, power bi, sql",7.79,2022,Data Analyst
+BBA,MECH,"Java, Spring, SQL, APIs",None,7.05,2022,Backend Engineer
+MBA,AI,"HTML, CSS, JavaScript, React",AWS,8.85,2020,Frontend Engineer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",Azure,7.01,2019,AI Engineer
+B.Tech,EEE,"Networking, Security, Linux, Python",AWS,9.21,2020,Cyber Security Analyst
+B.Tech,ECE,"statistics, excel, java, ml","statistics, excel, java, ml",7.6,2021,Data Analyst
+BBA,IT,"Flutter, Android, iOS",Azure,8.19,2019,Mobile App Developer
+B.Tech,CSE,"sql, statistics, power bi","sql, statistics, power bi",9.6,2020,Data Analyst
+BBA,EEE,"Java, Spring, SQL, APIs",None,8.32,2024,Backend Engineer
+BBA,IT,"Python, Pandas, Statistics, ML",AWS,8.85,2024,Data Scientist
+MBA,ECE,"AWS, Docker, Kubernetes, Linux",Google,9.06,2019,DevOps Engineer
+MBA,MECH,"HTML, CSS, JavaScript, React",None,6.55,2022,Frontend Engineer
+MBA,EEE,"sql, statistics, aws","sql, statistics, aws",6.59,2024,Cloud Engineer
+BBA,ECE,"Testing, Selenium, Automation",None,6.62,2021,QA Engineer
+B.Tech,DS,"power bi, statistics, python","power bi, statistics, python",9.49,2020,Data Analyst
+BBA,IT,"Flutter, Android, iOS",None,8.85,2024,Mobile App Developer
+B.Tech,AI,"AWS, Docker, Kubernetes, Linux",AWS,8.31,2019,DevOps Engineer
+B.Tech,MECH,"Python, Pandas, Statistics, ML",AWS,8.63,2020,Data Scientist
+BBA,EEE,"statistics, cloud, aws, c++","statistics, cloud, aws, c++",9.61,2021,Cloud Engineer
+BBA,CSE,"Networking, Security, Linux, Python",Google,8.57,2022,Cyber Security Analyst
+B.Tech,DS,"Testing, Selenium, Automation",AWS,8.15,2018,QA Engineer
+BBA,CSE,"Deep Learning, TensorFlow, Python",None,8.57,2022,AI Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+BBA,MECH,"Networking, Security, Linux, Python",AWS,8.01,2022,Cyber Security Analyst
+B.Tech,MECH,"Java, Spring, SQL, APIs",Google,6.07,2022,Backend Engineer
+MBA,EEE,"sql, c++","sql, c++",9.44,2024,Data Analyst
+BBA,IT,"ai, python, sql, ml","ai, python, sql, ml",7.52,2024,Data Analyst
+BBA,EEE,"AWS, Docker, Kubernetes, Linux",Google,6.26,2023,DevOps Engineer
+B.Tech,MECH,"AWS, Docker, Kubernetes, Linux",Google,8.63,2020,DevOps Engineer
+BBA,MECH,"Deep Learning, TensorFlow, Python",Google,9.63,2023,AI Engineer
+BBA,CSE,"Excel, SQL, Power BI, Analytics",None,8.57,2022,Business Analyst
+BBA,IT,"ai, sql, ml, aws","ai, sql, ml, aws",8.85,2024,ML Engineer
+BBA,MECH,"AWS, Docker, Kubernetes, Linux",None,9.63,2023,DevOps Engineer
+B.Tech,CSE,"Flutter, Android, iOS",Azure,7.36,2024,Mobile App Developer
+B.Tech,ECE,"azure, statistics, sql","azure, statistics, sql",7.01,2019,Cloud Engineer
+MBA,DS,"Flutter, Android, iOS",Azure,7.84,2019,Mobile App Developer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,EEE,"HTML, CSS, JavaScript, React",AWS,9.21,2020,Frontend Engineer
+B.Tech,AI,"python, statistics, ai, power bi","python, statistics, ai, power bi",6.81,2023,Data Analyst
+BBA,MECH,"Python, Pandas, Statistics, ML",Azure,9.63,2023,Data Scientist
+BBA,AI,"AWS, Docker, Kubernetes, Linux",AWS,9.57,2023,DevOps Engineer
+B.Tech,IT,"AWS, Docker, Kubernetes, Linux",Google,6.95,2019,DevOps Engineer
+BBA,ECE,"ai, java, power bi, sql","ai, java, power bi, sql",7.79,2022,Data Analyst
+BBA,CSE,"ai, c++, sql, aws","ai, c++, sql, aws",8.23,2022,ML Engineer
+BBA,IT,"Java, Spring, SQL, APIs",None,8.08,2020,Backend Engineer
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,8.69,2023,Business Analyst
+B.Tech,ECE,"Testing, Selenium, Automation",Google,8.99,2020,QA Engineer
+B.Tech,ECE,"java, python, ml, c++","java, python, ml, c++",9.66,2024,ML Engineer
+BBA,EEE,"Testing, Selenium, Automation",AWS,6.26,2023,QA Engineer
+B.Tech,EEE,"Flutter, Android, iOS",Google,9.21,2020,Mobile App Developer
+BBA,MECH,"Python, Pandas, Statistics, ML",AWS,7.05,2022,Data Scientist
+BBA,AI,"power bi, c++","power bi, c++",8.41,2020,Data Analyst
+MBA,IT,"ai, c++","ai, c++",8.63,2023,ML Engineer
+MBA,EEE,"Excel, SQL, Power BI, Analytics",Azure,6.78,2023,Business Analyst
+B.Tech,ECE,"Flutter, Android, iOS",Google,7.01,2019,Mobile App Developer
+B.Tech,AI,"sql, python, azure","sql, python, azure",8.45,2021,Cloud Engineer
+BBA,MECH,"HTML, CSS, JavaScript, React",Azure,7.05,2022,Frontend Engineer
+BBA,EEE,"Deep Learning, TensorFlow, Python",Azure,6.26,2023,AI Engineer
+BBA,MECH,"HTML, CSS, JavaScript, React",AWS,8.01,2022,Frontend Engineer
+B.Tech,MECH,"power bi, ai, ml","power bi, ai, ml",9.23,2019,ML Engineer
+MBA,ECE,"HTML, CSS, JavaScript, React",Google,9.06,2019,Frontend Engineer
+BBA,CSE,"React, Node.js, MongoDB, SQL",AWS,8.57,2022,Full Stack Developer
+B.Tech,ECE,"java, python, ml, c++","java, python, ml, c++",9.66,2024,ML Engineer
+BBA,IT,"React, Node.js, MongoDB, SQL",AWS,6.23,2023,Full Stack Developer
+BBA,AI,"Testing, Selenium, Automation",Google,9.57,2023,QA Engineer
+B.Tech,EEE,"python, azure, cloud","python, azure, cloud",9.22,2022,Cloud Engineer
+B.Tech,AI,"ai, java","ai, java",9.43,2022,ML Engineer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",Google,9.21,2020,Full Stack Developer
+B.Tech,MECH,"Java, Spring, SQL, APIs",Azure,8.63,2020,Backend Engineer
+BBA,MECH,"java, aws, ml","java, aws, ml",7.71,2021,Cloud Engineer
+B.Tech,ECE,"c++, power bi, ml","c++, power bi, ml",8.8,2020,ML Engineer
+B.Tech,DS,"AWS, Docker, Kubernetes, Linux",Azure,8.15,2018,DevOps Engineer
+B.Tech,DS,"React, Node.js, MongoDB, SQL",Google,9.49,2020,Full Stack Developer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",None,9.21,2020,Full Stack Developer
+MBA,EEE,"Flutter, Android, iOS",Google,7.21,2022,Mobile App Developer
+BBA,IT,"Python, Pandas, Statistics, ML",None,8.19,2019,Data Scientist
+BBA,ECE,"Networking, Security, Linux, Python",Google,6.62,2021,Cyber Security Analyst
+BBA,CSE,"Python, Pandas, Statistics, ML",None,8.57,2022,Data Scientist
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+MBA,EEE,"Testing, Selenium, Automation",AWS,7.72,2024,QA Engineer
+B.Tech,IT,"Java, Spring, SQL, APIs",AWS,9.66,2020,Backend Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,MECH,"sql, aws","sql, aws",8.64,2023,Cloud Engineer
+MBA,EEE,"AWS, Docker, Kubernetes, Linux",None,6.78,2023,DevOps Engineer
+BBA,EEE,"Testing, Selenium, Automation",AWS,6.26,2023,QA Engineer
+MBA,DS,"React, Node.js, MongoDB, SQL",AWS,7.84,2019,Full Stack Developer
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,9.21,2020,Business Analyst
+MBA,DS,"Java, Spring, SQL, APIs",None,7.84,2019,Backend Engineer
+B.Tech,EEE,"sql, c++, power bi","sql, c++, power bi",8.69,2023,Data Analyst
+BBA,IT,"Excel, SQL, Power BI, Analytics",AWS,9.8,2021,Business Analyst
+B.Tech,AI,"Deep Learning, TensorFlow, Python",Google,8.6,2020,AI Engineer
+B.Tech,CSE,"sql, ai, excel","sql, ai, excel",9.16,2018,ML Engineer
+BBA,MECH,"Java, Spring, SQL, APIs",None,8.01,2022,Backend Engineer
+B.Tech,MECH,"AWS, Docker, Kubernetes, Linux",Google,6.07,2022,DevOps Engineer
+BBA,MECH,"Flutter, Android, iOS",Azure,9.63,2023,Mobile App Developer
+BBA,IT,"Flutter, Android, iOS",None,9.8,2021,Mobile App Developer
+B.Tech,ECE,"Networking, Security, Linux, Python",Google,9.66,2024,Cyber Security Analyst
+BBA,IT,"Excel, SQL, Power BI, Analytics",None,8.85,2024,Business Analyst
+BBA,MECH,"Java, Spring, SQL, APIs",None,7.05,2022,Backend Engineer
+B.Tech,DS,"Excel, SQL, Power BI, Analytics",Azure,8.15,2018,Business Analyst
+B.Tech,AI,"Excel, SQL, Power BI, Analytics",None,8.6,2020,Business Analyst
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",None,8.69,2023,AI Engineer
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",None,9.21,2020,DevOps Engineer
+BBA,ECE,"c++, cloud, power bi","c++, cloud, power bi",6.62,2021,Cloud Engineer
+BBA,EEE,"Networking, Security, Linux, Python",Google,6.26,2023,Cyber Security Analyst
+BBA,ECE,"React, Node.js, MongoDB, SQL",Google,7.51,2020,Full Stack Developer
+BBA,MECH,"Testing, Selenium, Automation",Azure,7.05,2022,QA Engineer
+MBA,MECH,"Excel, SQL, Power BI, Analytics",Google,6.93,2022,Business Analyst
+MBA,DS,"excel, c++, sql, ml","excel, c++, sql, ml",9.42,2024,ML Engineer
+B.Tech,MECH,"ai, power bi","ai, power bi",6.07,2022,Data Analyst
+BBA,EEE,"Excel, SQL, Power BI, Analytics",AWS,6.26,2023,Business Analyst
+BBA,IT,"React, Node.js, MongoDB, SQL",Azure,8.08,2020,Full Stack Developer
+B.Tech,IT,"Deep Learning, TensorFlow, Python",Google,6.95,2019,AI Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",Google,9.66,2024,Full Stack Developer
+BBA,EEE,"React, Node.js, MongoDB, SQL",AWS,6.26,2023,Full Stack Developer
+MBA,EEE,"power bi, ml, aws","power bi, ml, aws",6.78,2023,Cloud Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",None,8.99,2020,Full Stack Developer
+MBA,EEE,"Java, Spring, SQL, APIs",None,6.78,2023,Backend Engineer
+BBA,AI,"React, Node.js, MongoDB, SQL",AWS,6.15,2024,Full Stack Developer
+B.Tech,AI,"Testing, Selenium, Automation",AWS,8.31,2019,QA Engineer
+MBA,EEE,"Python, Pandas, Statistics, ML",None,7.72,2024,Data Scientist
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",AWS,9.66,2024,Business Analyst
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",Azure,7.6,2021,DevOps Engineer
+MBA,CSE,"aws, cloud, c++","aws, cloud, c++",9.58,2020,Cloud Engineer
+B.Tech,AI,"cloud, aws, java","cloud, aws, java",6.95,2018,Cloud Engineer
+B.Tech,CSE,"sql, python","sql, python",8.69,2018,Data Analyst
+B.Tech,MECH,"ai, power bi","ai, power bi",6.07,2022,Data Analyst
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,9.21,2020,Business Analyst
+B.Tech,EEE,"Python, Pandas, Statistics, ML",None,9.21,2020,Data Scientist
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+BBA,AI,"AWS, Docker, Kubernetes, Linux",None,6.15,2024,DevOps Engineer
+B.Tech,MECH,"Deep Learning, TensorFlow, Python",Google,6.07,2022,AI Engineer
+BBA,IT,"Testing, Selenium, Automation",AWS,8.85,2024,QA Engineer
+BBA,AI,"Java, Spring, SQL, APIs",Google,9.57,2023,Backend Engineer
+B.Tech,AI,"Python, Pandas, Statistics, ML",None,6.95,2018,Data Scientist
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",Azure,9.21,2020,AI Engineer
+B.Tech,EEE,"Python, Pandas, Statistics, ML",Azure,8.69,2023,Data Scientist
+B.Tech,IT,"HTML, CSS, JavaScript, React",Azure,6.95,2019,Frontend Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+B.Tech,MECH,"Deep Learning, TensorFlow, Python",None,6.07,2022,AI Engineer
+BBA,CSE,"sql, power bi, statistics","sql, power bi, statistics",6.17,2019,Data Analyst
+B.Tech,EEE,"Python, Pandas, Statistics, ML",Azure,8.69,2023,Data Scientist
+BBA,ECE,"Python, Pandas, Statistics, ML",Google,7.51,2020,Data Scientist
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",None,8.69,2023,AI Engineer
+B.Tech,DS,"power bi, java, statistics, c++","power bi, java, statistics, c++",8.15,2018,Data Analyst
+B.Tech,EEE,"Testing, Selenium, Automation",AWS,9.21,2020,QA Engineer
+B.Tech,MECH,"Networking, Security, Linux, Python",Google,6.07,2022,Cyber Security Analyst
+BBA,EEE,"Testing, Selenium, Automation",AWS,8.32,2024,QA Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",None,8.99,2020,Full Stack Developer
+BBA,ECE,"AWS, Docker, Kubernetes, Linux",AWS,7.51,2020,DevOps Engineer
+BBA,AI,"React, Node.js, MongoDB, SQL",None,9.57,2023,Full Stack Developer
+MBA,EEE,"Deep Learning, TensorFlow, Python",Azure,7.21,2022,AI Engineer
+BBA,CSE,"cloud, ml, azure, python","cloud, ml, azure, python",8.76,2024,ML Engineer
+B.Tech,EEE,"Networking, Security, Linux, Python",AWS,9.21,2020,Cyber Security Analyst
+B.Tech,ECE,"Java, Spring, SQL, APIs",Google,6.3,2024,Backend Engineer
+MBA,DS,"Java, Spring, SQL, APIs",None,7.84,2019,Backend Engineer
+BBA,MECH,"HTML, CSS, JavaScript, React",AWS,8.01,2022,Frontend Engineer
+B.Tech,DS,"Networking, Security, Linux, Python",Azure,8.15,2018,Cyber Security Analyst
+BBA,MECH,"java, ml, sql, power bi","java, ml, sql, power bi",7.05,2022,Data Analyst
+B.Tech,AI,"Python, Pandas, Statistics, ML",Google,8.6,2020,Data Scientist
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+BBA,ECE,"sql, aws, java, cloud","sql, aws, java, cloud",8.2,2018,Cloud Engineer
+B.Tech,AI,"statistics, c++, excel, sql","statistics, c++, excel, sql",6.72,2020,Data Analyst
+B.Tech,DS,"HTML, CSS, JavaScript, React",Google,8.15,2018,Frontend Engineer
+B.Tech,MECH,"ml, cloud, excel, c++","ml, cloud, excel, c++",6.01,2023,Cloud Engineer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",AWS,8.99,2020,Frontend Engineer
+BBA,ECE,"HTML, CSS, JavaScript, React",None,7.51,2020,Frontend Engineer
+B.Tech,CSE,"sql, python","sql, python",8.69,2018,Data Analyst
+BBA,EEE,"Python, Pandas, Statistics, ML",Azure,8.32,2024,Data Scientist
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",Azure,9.21,2020,DevOps Engineer
+BBA,IT,"HTML, CSS, JavaScript, React",None,6.23,2023,Frontend Engineer
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,9.21,2020,Business Analyst
+B.Tech,IT,"React, Node.js, MongoDB, SQL",Azure,9.66,2020,Full Stack Developer
+MBA,ECE,"Testing, Selenium, Automation",Azure,9.06,2019,QA Engineer
+BBA,AI,"Excel, SQL, Power BI, Analytics",None,6.15,2024,Business Analyst
+B.Tech,ECE,"Networking, Security, Linux, Python",None,9.66,2024,Cyber Security Analyst
+BBA,MECH,"React, Node.js, MongoDB, SQL",None,9.63,2023,Full Stack Developer
+B.Tech,ECE,"Testing, Selenium, Automation",None,6.3,2024,QA Engineer
+B.Tech,AI,"Java, Spring, SQL, APIs",Azure,8.31,2019,Backend Engineer
+BBA,EEE,"HTML, CSS, JavaScript, React",Google,8.32,2024,Frontend Engineer
+BBA,IT,"HTML, CSS, JavaScript, React",Google,8.08,2020,Frontend Engineer
+B.Tech,AI,"Java, Spring, SQL, APIs",Google,8.6,2020,Backend Engineer
+BBA,CSE,"Java, Spring, SQL, APIs",Azure,8.57,2022,Backend Engineer
+B.Tech,AI,"Python, Pandas, Statistics, ML",Google,8.31,2019,Data Scientist
+BBA,EEE,"Java, Spring, SQL, APIs",AWS,8.43,2021,Backend Engineer
+MBA,MECH,"AWS, Docker, Kubernetes, Linux",None,6.93,2022,DevOps Engineer
+B.Tech,ECE,"Java, Spring, SQL, APIs",None,7.01,2019,Backend Engineer
+MBA,EEE,"AWS, Docker, Kubernetes, Linux",AWS,7.72,2024,DevOps Engineer
+B.Tech,EEE,"Testing, Selenium, Automation",None,8.69,2023,QA Engineer
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+MBA,EEE,"HTML, CSS, JavaScript, React",None,7.72,2024,Frontend Engineer
+B.Tech,MECH,"HTML, CSS, JavaScript, React",Google,6.07,2022,Frontend Engineer
+MBA,AI,"Java, Spring, SQL, APIs",Azure,8.85,2020,Backend Engineer
+BBA,IT,"Deep Learning, TensorFlow, Python",None,9.8,2021,AI Engineer
+BBA,IT,"React, Node.js, MongoDB, SQL",Google,9.8,2021,Full Stack Developer
+BBA,AI,"Deep Learning, TensorFlow, Python",Google,6.15,2024,AI Engineer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",None,8.99,2020,AI Engineer
+MBA,ECE,"Excel, SQL, Power BI, Analytics",None,9.06,2019,Business Analyst
+MBA,MECH,"Testing, Selenium, Automation",None,6.93,2022,QA Engineer
+MBA,DS,"Flutter, Android, iOS",None,7.84,2019,Mobile App Developer
+B.Tech,DS,"Flutter, Android, iOS",Google,8.15,2018,Mobile App Developer
+BBA,AI,"Flutter, Android, iOS",Azure,9.57,2023,Mobile App Developer
+BBA,MECH,"Excel, SQL, Power BI, Analytics",Azure,7.05,2022,Business Analyst
+B.Tech,AI,"React, Node.js, MongoDB, SQL",Azure,8.31,2019,Full Stack Developer
+BBA,CSE,"java, ml, python","java, ml, python",9.38,2023,ML Engineer
+MBA,EEE,"Excel, SQL, Power BI, Analytics",AWS,7.21,2022,Business Analyst
+BBA,IT,"Flutter, Android, iOS",Google,8.08,2020,Mobile App Developer
+B.Tech,AI,"React, Node.js, MongoDB, SQL",Azure,8.6,2020,Full Stack Developer
+BBA,ECE,"Networking, Security, Linux, Python",None,7.51,2020,Cyber Security Analyst
+BBA,EEE,"Python, Pandas, Statistics, ML",None,6.26,2023,Data Scientist
+BBA,AI,"sql, ml","sql, ml",7.87,2024,Data Analyst
+B.Tech,MECH,"Testing, Selenium, Automation",AWS,6.07,2022,QA Engineer
+BBA,IT,"Deep Learning, TensorFlow, Python",AWS,8.85,2024,AI Engineer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",None,7.6,2021,AI Engineer
+B.Tech,AI,"power bi, excel, python","power bi, excel, python",8.65,2021,Data Analyst
+MBA,MECH,"Networking, Security, Linux, Python",AWS,6.93,2022,Cyber Security Analyst
+MBA,AI,"Python, Pandas, Statistics, ML",Google,8.85,2020,Data Scientist
+BBA,EEE,"statistics, ml, cloud","statistics, ml, cloud",8.53,2020,ML Engineer
+B.Tech,AI,"excel, ml, cloud, python","excel, ml, cloud, python",8.31,2019,ML Engineer
+B.Tech,AI,"Testing, Selenium, Automation",AWS,8.31,2019,QA Engineer
+BBA,MECH,"AWS, Docker, Kubernetes, Linux",Google,7.05,2022,DevOps Engineer
+B.Tech,DS,"Testing, Selenium, Automation",AWS,9.49,2020,QA Engineer
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",AWS,9.66,2024,DevOps Engineer
+BBA,MECH,"excel, c++","excel, c++",6.35,2018,Data Analyst
+B.Tech,AI,"HTML, CSS, JavaScript, React",None,6.95,2018,Frontend Engineer
+MBA,DS,"Deep Learning, TensorFlow, Python",Google,7.84,2019,AI Engineer
+MBA,DS,"Networking, Security, Linux, Python",AWS,7.84,2019,Cyber Security Analyst
+BBA,MECH,"Deep Learning, TensorFlow, Python",AWS,7.05,2022,AI Engineer
+MBA,MECH,"java, c++, excel","java, c++, excel",6.55,2022,Data Analyst
+BBA,CSE,"sql, statistics, cloud","sql, statistics, cloud",9.57,2019,Cloud Engineer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",Google,9.21,2020,Full Stack Developer
+B.Tech,ECE,"Testing, Selenium, Automation",Google,7.6,2021,QA Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",Azure,7.6,2021,Frontend Engineer
+BBA,IT,"power bi, c++","power bi, c++",6.23,2023,Data Analyst
+BBA,AI,"Flutter, Android, iOS",Google,6.15,2024,Mobile App Developer
+B.Tech,DS,"cloud, java, power bi, excel","cloud, java, power bi, excel",8.38,2024,Cloud Engineer
+MBA,DS,"aws, azure","aws, azure",7.82,2024,Cloud Engineer
+BBA,IT,"Java, Spring, SQL, APIs",Google,8.19,2019,Backend Engineer
+B.Tech,AI,"AWS, Docker, Kubernetes, Linux",None,6.95,2018,DevOps Engineer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",AWS,6.3,2024,Data Scientist
+B.Tech,AI,"HTML, CSS, JavaScript, React",Azure,8.31,2019,Frontend Engineer
+B.Tech,AI,"Networking, Security, Linux, Python",Google,8.6,2020,Cyber Security Analyst
+BBA,MECH,"azure, sql","azure, sql",6.35,2024,Cloud Engineer
+BBA,EEE,"Flutter, Android, iOS",None,6.26,2023,Mobile App Developer
+BBA,ECE,"Flutter, Android, iOS",None,7.51,2020,Mobile App Developer
+BBA,IT,"Excel, SQL, Power BI, Analytics",Google,8.19,2019,Business Analyst
+BBA,IT,"Java, Spring, SQL, APIs",None,8.85,2024,Backend Engineer
+B.Tech,ECE,"Flutter, Android, iOS",None,9.66,2024,Mobile App Developer
+BBA,AI,"HTML, CSS, JavaScript, React",None,6.15,2024,Frontend Engineer
+BBA,AI,"Networking, Security, Linux, Python",Google,7.89,2020,Cyber Security Analyst
+B.Tech,ECE,"Java, Spring, SQL, APIs",None,9.66,2024,Backend Engineer
+MBA,EEE,"HTML, CSS, JavaScript, React",AWS,7.21,2022,Frontend Engineer
+B.Tech,DS,"java, c++, cloud, python","java, c++, cloud, python",7.63,2022,Cloud Engineer
+BBA,AI,"Networking, Security, Linux, Python",Google,6.15,2024,Cyber Security Analyst
+BBA,IT,"python, ai, cloud, aws","python, ai, cloud, aws",9.06,2024,ML Engineer
+BBA,AI,"HTML, CSS, JavaScript, React",AWS,9.57,2023,Frontend Engineer
+B.Tech,EEE,"excel, cloud","excel, cloud",8.51,2019,Cloud Engineer
+B.Tech,EEE,"Java, Spring, SQL, APIs",AWS,8.69,2023,Backend Engineer
+BBA,CSE,"Flutter, Android, iOS",Azure,8.57,2022,Mobile App Developer
+MBA,EEE,"Java, Spring, SQL, APIs",None,7.21,2022,Backend Engineer
+B.Tech,AI,"Excel, SQL, Power BI, Analytics",Azure,6.95,2018,Business Analyst
+BBA,AI,"Flutter, Android, iOS",None,6.15,2024,Mobile App Developer
+MBA,MECH,"Networking, Security, Linux, Python",None,6.55,2022,Cyber Security Analyst
+MBA,DS,"statistics, aws","statistics, aws",9.3,2024,Cloud Engineer
+B.Tech,MECH,"Deep Learning, TensorFlow, Python",AWS,8.63,2020,AI Engineer
+BBA,ECE,"ai, python, statistics","ai, python, statistics",7.63,2018,Software Developer
+MBA,MECH,"Python, Pandas, Statistics, ML",AWS,6.55,2022,Data Scientist
+MBA,EEE,"Testing, Selenium, Automation",Azure,6.78,2023,QA Engineer
+BBA,AI,"Python, Pandas, Statistics, ML",Google,7.89,2020,Data Scientist
+BBA,CSE,"HTML, CSS, JavaScript, React",AWS,8.57,2022,Frontend Engineer
+BBA,IT,"HTML, CSS, JavaScript, React",AWS,8.85,2024,Frontend Engineer
+B.Tech,EEE,"Networking, Security, Linux, Python",AWS,9.21,2020,Cyber Security Analyst
+BBA,CSE,"java, ml, python","java, ml, python",9.38,2023,ML Engineer
+B.Tech,EEE,"Java, Spring, SQL, APIs",None,9.21,2020,Backend Engineer
+BBA,EEE,"cloud, azure, c++, sql","cloud, azure, c++, sql",8.66,2020,Cloud Engineer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",Google,8.69,2023,Full Stack Developer
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",AWS,9.66,2024,DevOps Engineer
+MBA,EEE,"Flutter, Android, iOS",None,7.72,2024,Mobile App Developer
+MBA,AI,"Networking, Security, Linux, Python",AWS,8.85,2020,Cyber Security Analyst
+B.Tech,AI,"statistics, sql","statistics, sql",8.6,2020,Data Analyst
+BBA,AI,"React, Node.js, MongoDB, SQL",Azure,7.89,2020,Full Stack Developer
+B.Tech,MECH,"Excel, SQL, Power BI, Analytics",AWS,6.07,2022,Business Analyst
+BBA,IT,"python, ai, cloud, aws","python, ai, cloud, aws",9.06,2024,ML Engineer
+B.Tech,EEE,"HTML, CSS, JavaScript, React",AWS,8.69,2023,Frontend Engineer
+BBA,AI,"Testing, Selenium, Automation",None,6.15,2024,QA Engineer
+B.Tech,ECE,"java, python, ml, c++","java, python, ml, c++",9.66,2024,ML Engineer
+MBA,DS,"Python, Pandas, Statistics, ML",None,7.84,2019,Data Scientist
+B.Tech,EEE,"Networking, Security, Linux, Python",Google,8.69,2023,Cyber Security Analyst
+BBA,CSE,"Testing, Selenium, Automation",AWS,8.57,2022,QA Engineer
+MBA,EEE,"excel, ai, c++","excel, ai, c++",7.72,2024,Data Analyst
+B.Tech,IT,"ai, excel, python","ai, excel, python",7.08,2021,Data Analyst
+BBA,MECH,"AWS, Docker, Kubernetes, Linux",Google,7.05,2022,DevOps Engineer
+MBA,DS,"Deep Learning, TensorFlow, Python",None,7.84,2019,AI Engineer
+BBA,MECH,"c++, sql","c++, sql",8.01,2022,Data Analyst
+BBA,IT,"Python, Pandas, Statistics, ML",Google,9.8,2021,Data Scientist
+BBA,CSE,"React, Node.js, MongoDB, SQL",AWS,8.57,2022,Full Stack Developer
+BBA,EEE,"Networking, Security, Linux, Python",AWS,8.32,2024,Cyber Security Analyst
+BBA,CSE,"java, aws","java, aws",8.57,2022,Cloud Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,AI,"Flutter, Android, iOS",Google,8.6,2020,Mobile App Developer
+MBA,ECE,"Java, Spring, SQL, APIs",AWS,9.06,2019,Backend Engineer
+BBA,MECH,"Deep Learning, TensorFlow, Python",Google,8.01,2022,AI Engineer
+BBA,EEE,"aws, ai, power bi, excel","aws, ai, power bi, excel",8.84,2021,ML Engineer
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,DS,"Java, Spring, SQL, APIs",Google,9.49,2020,Backend Engineer
+B.Tech,CSE,"HTML, CSS, JavaScript, React",AWS,7.36,2024,Frontend Engineer
+MBA,AI,"Testing, Selenium, Automation",None,8.85,2020,QA Engineer
+MBA,ECE,"cloud, python, ai, c++","cloud, python, ai, c++",9.68,2022,ML Engineer
+MBA,DS,"HTML, CSS, JavaScript, React",None,7.84,2019,Frontend Engineer
+BBA,MECH,"Excel, SQL, Power BI, Analytics",Azure,8.01,2022,Business Analyst
+MBA,DS,"excel, c++, ml","excel, c++, ml",7.05,2018,Data Analyst
+BBA,CSE,"Testing, Selenium, Automation",AWS,8.57,2022,QA Engineer
+BBA,ECE,"HTML, CSS, JavaScript, React",Azure,6.62,2021,Frontend Engineer
+BBA,ECE,"ai, python, statistics","ai, python, statistics",7.63,2018,Software Developer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",AWS,7.01,2019,Business Analyst
+BBA,ECE,"Excel, SQL, Power BI, Analytics",AWS,7.51,2020,Business Analyst
+B.Tech,AI,"Flutter, Android, iOS",None,6.95,2018,Mobile App Developer
+BBA,MECH,"Testing, Selenium, Automation",AWS,8.01,2022,QA Engineer
+B.Tech,IT,"excel, python, cloud, sql","excel, python, cloud, sql",7.81,2024,Cloud Engineer
+BBA,IT,"ai, sql, ml, aws","ai, sql, ml, aws",8.85,2024,ML Engineer
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",Azure,9.21,2020,AI Engineer
+B.Tech,ECE,"Testing, Selenium, Automation",Google,9.66,2024,QA Engineer
+BBA,ECE,"AWS, Docker, Kubernetes, Linux",Azure,6.62,2021,DevOps Engineer
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+BBA,EEE,"HTML, CSS, JavaScript, React",Google,6.26,2023,Frontend Engineer
+BBA,CSE,"python, power bi","python, power bi",8.97,2023,Data Analyst
+MBA,MECH,"java, c++, excel","java, c++, excel",6.55,2022,Data Analyst
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+BBA,MECH,"Excel, SQL, Power BI, Analytics",Azure,7.05,2022,Business Analyst
+BBA,MECH,"Python, Pandas, Statistics, ML",None,8.01,2022,Data Scientist
+BBA,AI,"Flutter, Android, iOS",AWS,7.89,2020,Mobile App Developer
+BBA,EEE,"Excel, SQL, Power BI, Analytics",Google,8.32,2024,Business Analyst
+BBA,IT,"Python, Pandas, Statistics, ML",None,6.23,2023,Data Scientist
+B.Tech,ECE,"Networking, Security, Linux, Python",Google,6.3,2024,Cyber Security Analyst
+B.Tech,AI,"power bi, excel, python","power bi, excel, python",8.65,2021,Data Analyst
+BBA,IT,"Deep Learning, TensorFlow, Python",Google,8.08,2020,AI Engineer
+B.Tech,AI,"Excel, SQL, Power BI, Analytics",Azure,8.31,2019,Business Analyst
+B.Tech,MECH,"Flutter, Android, iOS",AWS,6.07,2022,Mobile App Developer
+B.Tech,IT,"excel, java","excel, java",8.39,2018,Data Analyst
+B.Tech,IT,"Python, Pandas, Statistics, ML",Azure,9.66,2020,Data Scientist
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",Google,9.21,2020,AI Engineer
+MBA,ECE,"Python, Pandas, Statistics, ML",Azure,9.06,2019,Data Scientist
+BBA,AI,"Python, Pandas, Statistics, ML",Azure,9.57,2023,Data Scientist
+BBA,IT,"power bi, statistics","power bi, statistics",9.61,2023,Data Analyst
+B.Tech,EEE,"java, power bi","java, power bi",6.08,2022,Data Analyst
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",Azure,9.66,2024,AI Engineer
+BBA,EEE,"statistics, ml","statistics, ml",8.37,2023,ML Engineer
+MBA,MECH,"Excel, SQL, Power BI, Analytics",Google,6.55,2022,Business Analyst
+B.Tech,EEE,"HTML, CSS, JavaScript, React",AWS,9.21,2020,Frontend Engineer
+B.Tech,EEE,"Deep Learning, TensorFlow, Python",Azure,9.21,2020,AI Engineer
+BBA,EEE,"Excel, SQL, Power BI, Analytics",AWS,6.26,2023,Business Analyst
+B.Tech,AI,"Networking, Security, Linux, Python",Google,6.95,2018,Cyber Security Analyst
+BBA,MECH,"Networking, Security, Linux, Python",AWS,7.05,2022,Cyber Security Analyst
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+B.Tech,EEE,"Python, Pandas, Statistics, ML",None,9.21,2020,Data Scientist
+BBA,EEE,"React, Node.js, MongoDB, SQL",Azure,8.43,2021,Full Stack Developer
+BBA,EEE,"Networking, Security, Linux, Python",AWS,8.43,2021,Cyber Security Analyst
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",None,8.99,2020,DevOps Engineer
+BBA,MECH,"sql, ml, power bi","sql, ml, power bi",8.38,2020,ML Engineer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",Google,8.69,2023,Full Stack Developer
+MBA,AI,"Excel, SQL, Power BI, Analytics",AWS,8.85,2020,Business Analyst
+B.Tech,IT,"Excel, SQL, Power BI, Analytics",Azure,6.95,2019,Business Analyst
+B.Tech,ECE,"AWS, Docker, Kubernetes, Linux",Azure,7.01,2019,DevOps Engineer
+B.Tech,EEE,"React, Node.js, MongoDB, SQL",Google,9.21,2020,Full Stack Developer
+B.Tech,CSE,"power bi, python, statistics","power bi, python, statistics",9.53,2024,Data Analyst
+BBA,MECH,"AWS, Docker, Kubernetes, Linux",Google,8.01,2022,DevOps Engineer
+MBA,ECE,"Networking, Security, Linux, Python",AWS,9.06,2019,Cyber Security Analyst
+B.Tech,ECE,"Java, Spring, SQL, APIs",None,8.99,2020,Backend Engineer
+MBA,MECH,"Flutter, Android, iOS",AWS,6.55,2022,Mobile App Developer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",None,8.99,2020,Business Analyst
+BBA,EEE,"power bi, python","power bi, python",9.2,2024,Data Analyst
+BBA,IT,"HTML, CSS, JavaScript, React",Google,8.19,2019,Frontend Engineer
+MBA,EEE,"Deep Learning, TensorFlow, Python",Azure,7.21,2022,AI Engineer
+MBA,EEE,"React, Node.js, MongoDB, SQL",AWS,7.72,2024,Full Stack Developer
+BBA,MECH,"azure, cloud, python, sql","azure, cloud, python, sql",9.63,2023,Cloud Engineer
+MBA,DS,"Testing, Selenium, Automation",Google,7.84,2019,QA Engineer
+B.Tech,DS,"Networking, Security, Linux, Python",AWS,9.49,2020,Cyber Security Analyst
+BBA,ECE,"Deep Learning, TensorFlow, Python",AWS,7.51,2020,AI Engineer
+BBA,CSE,"Excel, SQL, Power BI, Analytics",None,8.57,2022,Business Analyst
+B.Tech,MECH,"java, ai, statistics, power bi","java, ai, statistics, power bi",6.3,2020,Data Analyst
+BBA,IT,"Networking, Security, Linux, Python",Azure,8.85,2024,Cyber Security Analyst
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+BBA,DS,"cloud, ml, aws","cloud, ml, aws",6.59,2023,Cloud Engineer
+BBA,EEE,"Java, Spring, SQL, APIs",None,6.26,2023,Backend Engineer
+MBA,DS,"HTML, CSS, JavaScript, React",AWS,7.84,2019,Frontend Engineer
+MBA,CSE,"ml, azure, statistics","ml, azure, statistics",6.63,2018,Cloud Engineer
+B.Tech,MECH,"sql, c++","sql, c++",8.25,2023,Data Analyst
+MBA,MECH,"Flutter, Android, iOS",Google,6.93,2022,Mobile App Developer
+BBA,IT,"java, cloud, ml","java, cloud, ml",8.08,2020,ML Engineer
+B.Tech,MECH,"java, ai, azure, cloud","java, ai, azure, cloud",8.63,2020,ML Engineer
+B.Tech,DS,"React, Node.js, MongoDB, SQL",Azure,8.15,2018,Full Stack Developer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+BBA,AI,"HTML, CSS, JavaScript, React",None,7.89,2020,Frontend Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,DS,"Deep Learning, TensorFlow, Python",Azure,8.15,2018,AI Engineer
+B.Tech,ECE,"Testing, Selenium, Automation",Google,8.99,2020,QA Engineer
+BBA,AI,"Excel, SQL, Power BI, Analytics",None,7.89,2020,Business Analyst
+B.Tech,MECH,"Flutter, Android, iOS",Azure,8.63,2020,Mobile App Developer
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,8.69,2023,Business Analyst
+MBA,MECH,"Deep Learning, TensorFlow, Python",AWS,6.93,2022,AI Engineer
+BBA,AI,"HTML, CSS, JavaScript, React",AWS,6.15,2024,Frontend Engineer
+BBA,AI,"Deep Learning, TensorFlow, Python",Azure,9.57,2023,AI Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+BBA,AI,"HTML, CSS, JavaScript, React",Azure,7.89,2020,Frontend Engineer
+MBA,DS,"React, Node.js, MongoDB, SQL",AWS,7.84,2019,Full Stack Developer
+B.Tech,MECH,"HTML, CSS, JavaScript, React",Google,8.63,2020,Frontend Engineer
+BBA,AI,"Networking, Security, Linux, Python",Azure,6.15,2024,Cyber Security Analyst
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+MBA,MECH,"java, c++, aws, ai","java, c++, aws, ai",6.93,2021,Cloud Engineer
+BBA,ECE,"Deep Learning, TensorFlow, Python",Azure,6.62,2021,AI Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+BBA,ECE,"AWS, Docker, Kubernetes, Linux",Google,7.51,2020,DevOps Engineer
+BBA,ECE,"Python, Pandas, Statistics, ML",AWS,7.51,2020,Data Scientist
+MBA,AI,"excel, azure, statistics, cloud","excel, azure, statistics, cloud",8.58,2021,Cloud Engineer
+BBA,AI,"Deep Learning, TensorFlow, Python",Azure,7.89,2020,AI Engineer
+MBA,DS,"ml, statistics","ml, statistics",7.93,2024,Software Developer
+B.Tech,AI,"Python, Pandas, Statistics, ML",Google,8.31,2019,Data Scientist
+MBA,MECH,"AWS, Docker, Kubernetes, Linux",AWS,6.55,2022,DevOps Engineer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+BBA,EEE,"Flutter, Android, iOS",None,6.26,2023,Mobile App Developer
+B.Tech,AI,"Testing, Selenium, Automation",AWS,6.95,2018,QA Engineer
+B.Tech,MECH,"excel, java, aws","excel, java, aws",7.97,2021,Cloud Engineer
+MBA,EEE,"Flutter, Android, iOS",Google,7.21,2022,Mobile App Developer
+BBA,AI,"Testing, Selenium, Automation",Azure,6.15,2024,QA Engineer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",AWS,6.3,2024,Frontend Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+B.Tech,ECE,"Testing, Selenium, Automation",Azure,7.01,2019,QA Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",None,8.99,2020,Business Analyst
+BBA,MECH,"React, Node.js, MongoDB, SQL",None,7.05,2022,Full Stack Developer
+BBA,EEE,"Excel, SQL, Power BI, Analytics",Azure,8.43,2021,Business Analyst
+B.Tech,MECH,"React, Node.js, MongoDB, SQL",AWS,6.07,2022,Full Stack Developer
+MBA,EEE,"React, Node.js, MongoDB, SQL",Azure,7.21,2022,Full Stack Developer
+B.Tech,ECE,"java, python, ml, c++","java, python, ml, c++",9.66,2024,ML Engineer
+B.Tech,EEE,"Java, Spring, SQL, APIs",AWS,8.69,2023,Backend Engineer
+BBA,AI,"c++, power bi, cloud","c++, power bi, cloud",7.22,2021,Cloud Engineer
+MBA,ECE,"React, Node.js, MongoDB, SQL",AWS,9.06,2019,Full Stack Developer
+BBA,AI,"Java, Spring, SQL, APIs",AWS,6.15,2024,Backend Engineer
+MBA,DS,"AWS, Docker, Kubernetes, Linux",Azure,7.84,2019,DevOps Engineer
+BBA,MECH,"Python, Pandas, Statistics, ML",None,8.01,2022,Data Scientist
+BBA,MECH,"Java, Spring, SQL, APIs",None,8.01,2022,Backend Engineer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",None,8.99,2020,AI Engineer
+BBA,AI,"Excel, SQL, Power BI, Analytics",Google,6.15,2024,Business Analyst
+BBA,AI,"Python, Pandas, Statistics, ML",AWS,6.15,2024,Data Scientist
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+MBA,IT,"aws, c++, java","aws, c++, java",9.23,2018,Cloud Engineer
+B.Tech,EEE,"Flutter, Android, iOS",Google,9.21,2020,Mobile App Developer
+B.Tech,EEE,"Testing, Selenium, Automation",Azure,9.21,2020,QA Engineer
+B.Tech,ECE,"Deep Learning, TensorFlow, Python",None,9.66,2024,AI Engineer
+BBA,MECH,"Flutter, Android, iOS",AWS,7.05,2022,Mobile App Developer
+MBA,EEE,"Deep Learning, TensorFlow, Python",Google,7.72,2024,AI Engineer
+BBA,EEE,"AWS, Docker, Kubernetes, Linux",None,8.43,2021,DevOps Engineer
+MBA,EEE,"Networking, Security, Linux, Python",AWS,6.78,2023,Cyber Security Analyst
+B.Tech,MECH,"ai, power bi","ai, power bi",6.07,2022,Data Analyst
+MBA,EEE,"azure, ai","azure, ai",8.57,2019,ML Engineer
+BBA,AI,"React, Node.js, MongoDB, SQL",Google,6.15,2024,Full Stack Developer
+B.Tech,IT,"sql, excel, ml, statistics","sql, excel, ml, statistics",8.31,2023,ML Engineer
+MBA,AI,"aws, c++, ai, sql","aws, c++, ai, sql",8.85,2020,ML Engineer
+BBA,MECH,"Networking, Security, Linux, Python",AWS,7.05,2022,Cyber Security Analyst
+MBA,EEE,"Networking, Security, Linux, Python",None,7.21,2022,Cyber Security Analyst
+BBA,CSE,"Python, Pandas, Statistics, ML",None,8.57,2022,Data Scientist
+B.Tech,IT,"Excel, SQL, Power BI, Analytics",None,9.66,2020,Business Analyst
+BBA,CSE,"Flutter, Android, iOS",Azure,8.57,2022,Mobile App Developer
+B.Tech,ECE,"Testing, Selenium, Automation",Azure,9.66,2024,QA Engineer
+BBA,MECH,"React, Node.js, MongoDB, SQL",Azure,8.01,2022,Full Stack Developer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",AWS,9.66,2024,Frontend Engineer
+B.Tech,CSE,"Excel, SQL, Power BI, Analytics",AWS,7.36,2024,Business Analyst
+BBA,ECE,"Excel, SQL, Power BI, Analytics",Azure,6.62,2021,Business Analyst
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+BBA,MECH,"Testing, Selenium, Automation",AWS,8.01,2022,QA Engineer
+BBA,MECH,"statistics, power bi, ml, aws","statistics, power bi, ml, aws",9.66,2022,ML Engineer
+B.Tech,DS,"power bi, statistics, python","power bi, statistics, python",9.49,2020,Data Analyst
+BBA,AI,"AWS, Docker, Kubernetes, Linux",Azure,6.15,2024,DevOps Engineer
+B.Tech,MECH,"power bi, statistics","power bi, statistics",8.77,2024,Data Analyst
+MBA,AI,"power bi, cloud","power bi, cloud",7.74,2020,Cloud Engineer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",None,7.6,2021,Business Analyst
+B.Tech,EEE,"Flutter, Android, iOS",Google,9.21,2020,Mobile App Developer
+MBA,MECH,"ai, power bi, sql","ai, power bi, sql",9.14,2022,ML Engineer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",Google,6.3,2024,Business Analyst
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+MBA,EEE,"java, cloud, sql","java, cloud, sql",8.77,2020,Cloud Engineer
+B.Tech,ECE,"cloud, ml, excel, c++","cloud, ml, excel, c++",8.99,2020,ML Engineer
+BBA,IT,"Networking, Security, Linux, Python",Google,6.23,2023,Cyber Security Analyst
+B.Tech,ECE,"Networking, Security, Linux, Python",Azure,8.99,2020,Cyber Security Analyst
+B.Tech,DS,"Python, Pandas, Statistics, ML",AWS,9.49,2020,Data Scientist
+BBA,MECH,"Excel, SQL, Power BI, Analytics",Google,9.63,2023,Business Analyst
+BBA,DS,"c++, aws, sql","c++, aws, sql",7.76,2023,Cloud Engineer
+BBA,ECE,"excel, aws","excel, aws",9.52,2019,Cloud Engineer
+MBA,EEE,"AWS, Docker, Kubernetes, Linux",AWS,7.21,2022,DevOps Engineer
+B.Tech,IT,"Networking, Security, Linux, Python",AWS,6.95,2019,Cyber Security Analyst
+BBA,EEE,"Python, Pandas, Statistics, ML",None,6.26,2023,Data Scientist
+B.Tech,MECH,"Testing, Selenium, Automation",AWS,6.07,2022,QA Engineer
+MBA,DS,"Excel, SQL, Power BI, Analytics",Azure,7.84,2019,Business Analyst
+B.Tech,ECE,"Python, Pandas, Statistics, ML",AWS,8.99,2020,Data Scientist
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+MBA,EEE,"azure, ai","azure, ai",8.57,2019,ML Engineer
+B.Tech,AI,"Testing, Selenium, Automation",None,8.6,2020,QA Engineer
+BBA,EEE,"python, aws, azure","python, aws, azure",6.26,2023,Cloud Engineer
+MBA,DS,"Testing, Selenium, Automation",Google,7.84,2019,QA Engineer
+BBA,EEE,"statistics, ml, cloud","statistics, ml, cloud",8.53,2020,ML Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+BBA,ECE,"python, ai, azure","python, ai, azure",8.17,2019,ML Engineer
+MBA,ECE,"Flutter, Android, iOS",Google,9.06,2019,Mobile App Developer
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+BBA,ECE,"Python, Pandas, Statistics, ML",Google,6.62,2021,Data Scientist
+BBA,ECE,"ml, ai","ml, ai",7.51,2020,Software Developer
+B.Tech,ECE,"HTML, CSS, JavaScript, React",Google,7.01,2019,Frontend Engineer
+B.Tech,CSE,"Networking, Security, Linux, Python",Azure,7.36,2024,Cyber Security Analyst
+BBA,EEE,"Flutter, Android, iOS",None,8.43,2021,Mobile App Developer
+BBA,EEE,"AWS, Docker, Kubernetes, Linux",Google,8.32,2024,DevOps Engineer
+MBA,MECH,"HTML, CSS, JavaScript, React",None,6.93,2022,Frontend Engineer
+B.Tech,AI,"Java, Spring, SQL, APIs",Azure,8.31,2019,Backend Engineer
+B.Tech,AI,"azure, python, sql","azure, python, sql",7.64,2021,Cloud Engineer
+BBA,IT,"Testing, Selenium, Automation",Google,9.8,2021,QA Engineer
+MBA,DS,"statistics, python, ml","statistics, python, ml",8.53,2024,ML Engineer
+MBA,EEE,"Python, Pandas, Statistics, ML",Azure,6.78,2023,Data Scientist
+MBA,CSE,"azure, power bi, cloud, excel","azure, power bi, cloud, excel",7.95,2020,Cloud Engineer
+BBA,ECE,"Flutter, Android, iOS",AWS,7.51,2020,Mobile App Developer
+B.Tech,ECE,"java, c++, power bi","java, c++, power bi",6.3,2024,Data Analyst
+MBA,ECE,"ml, aws","ml, aws",9.29,2019,ML Engineer
+B.Tech,EEE,"Python, Pandas, Statistics, ML",None,9.21,2020,Data Scientist
+BBA,IT,"Testing, Selenium, Automation",Google,8.19,2019,QA Engineer
+MBA,DS,"ml, excel","ml, excel",6.56,2022,Data Analyst
+MBA,EEE,"Networking, Security, Linux, Python",None,7.21,2022,Cyber Security Analyst
+MBA,ECE,"ml, power bi, statistics","ml, power bi, statistics",8.83,2021,ML Engineer
+BBA,EEE,"python, ml, ai","python, ml, ai",9.43,2018,ML Engineer
+B.Tech,ECE,"Networking, Security, Linux, Python",Azure,8.99,2020,Cyber Security Analyst
+MBA,MECH,"Python, Pandas, Statistics, ML",None,6.93,2022,Data Scientist
+B.Tech,MECH,"Python, Pandas, Statistics, ML",AWS,6.07,2022,Data Scientist
+BBA,IT,"aws, power bi, sql","aws, power bi, sql",8.19,2019,Cloud Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,EEE,"Flutter, Android, iOS",None,8.69,2023,Mobile App Developer
+B.Tech,AI,"AWS, Docker, Kubernetes, Linux",AWS,8.31,2019,DevOps Engineer
+B.Tech,MECH,"sql, c++","sql, c++",8.25,2023,Data Analyst
+B.Tech,ECE,"HTML, CSS, JavaScript, React",None,9.66,2024,Frontend Engineer
+B.Tech,EEE,"ml, java","ml, java",9.21,2020,ML Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+MBA,EEE,"Testing, Selenium, Automation",None,7.21,2022,QA Engineer
+B.Tech,EEE,"Testing, Selenium, Automation",AWS,9.21,2020,QA Engineer
+BBA,EEE,"cloud, python, statistics, ml","cloud, python, statistics, ml",8.32,2024,ML Engineer
+BBA,MECH,"Flutter, Android, iOS",AWS,7.05,2022,Mobile App Developer
+BBA,AI,"power bi, ai, aws, sql","power bi, ai, aws, sql",9.57,2023,ML Engineer
+B.Tech,EEE,"Flutter, Android, iOS",None,8.69,2023,Mobile App Developer
+MBA,MECH,"React, Node.js, MongoDB, SQL",AWS,6.93,2022,Full Stack Developer
+BBA,AI,"React, Node.js, MongoDB, SQL",AWS,7.89,2020,Full Stack Developer
+B.Tech,ECE,"Java, Spring, SQL, APIs",None,9.66,2024,Backend Engineer
+BBA,MECH,"Networking, Security, Linux, Python",AWS,9.63,2023,Cyber Security Analyst
+BBA,IT,"Excel, SQL, Power BI, Analytics",Azure,6.23,2023,Business Analyst
+B.Tech,AI,"HTML, CSS, JavaScript, React",None,8.6,2020,Frontend Engineer
+BBA,AI,"Deep Learning, TensorFlow, Python",Azure,7.89,2020,AI Engineer
+B.Tech,MECH,"React, Node.js, MongoDB, SQL",AWS,8.63,2020,Full Stack Developer
+B.Tech,EEE,"Excel, SQL, Power BI, Analytics",Azure,9.21,2020,Business Analyst
+BBA,EEE,"ml, azure, statistics, power bi","ml, azure, statistics, power bi",8.43,2021,ML Engineer
+B.Tech,MECH,"Testing, Selenium, Automation",Azure,8.63,2020,QA Engineer
+B.Tech,AI,"Flutter, Android, iOS",Google,8.31,2019,Mobile App Developer
+B.Tech,IT,"c++, python","c++, python",6.95,2019,Software Developer
+BBA,AI,"Java, Spring, SQL, APIs",AWS,7.89,2020,Backend Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",Google,6.3,2024,Full Stack Developer
+B.Tech,MECH,"Networking, Security, Linux, Python",Azure,8.63,2020,Cyber Security Analyst
+MBA,AI,"React, Node.js, MongoDB, SQL",Azure,8.85,2020,Full Stack Developer
+B.Tech,IT,"Flutter, Android, iOS",AWS,9.66,2020,Mobile App Developer
+B.Tech,DS,"AWS, Docker, Kubernetes, Linux",Azure,9.49,2020,DevOps Engineer
+MBA,EEE,"React, Node.js, MongoDB, SQL",Google,6.78,2023,Full Stack Developer
+BBA,ECE,"Testing, Selenium, Automation",AWS,7.51,2020,QA Engineer
+MBA,DS,"python, java, ai, azure","python, java, ai, azure",6.61,2024,Cloud Engineer
+BBA,EEE,"Python, Pandas, Statistics, ML",None,8.43,2021,Data Scientist
+BBA,AI,"Python, Pandas, Statistics, ML",None,7.89,2020,Data Scientist
+B.Tech,ECE,"Flutter, Android, iOS",None,8.99,2020,Mobile App Developer
+B.Tech,CSE,"aws, sql","aws, sql",8.26,2023,Cloud Engineer
+BBA,ECE,"Deep Learning, TensorFlow, Python",AWS,7.51,2020,AI Engineer
+BBA,EEE,"python, ml, ai","python, ml, ai",9.43,2018,ML Engineer
+BBA,EEE,"Testing, Selenium, Automation",Azure,8.43,2021,QA Engineer
+MBA,DS,"statistics, python, ml","statistics, python, ml",8.53,2024,ML Engineer
+B.Tech,IT,"React, Node.js, MongoDB, SQL",AWS,6.95,2019,Full Stack Developer
+B.Tech,ECE,"Flutter, Android, iOS",Azure,6.3,2024,Mobile App Developer
+B.Tech,EEE,"Java, Spring, SQL, APIs",None,9.21,2020,Backend Engineer
+BBA,IT,"React, Node.js, MongoDB, SQL",Google,8.19,2019,Full Stack Developer
+MBA,DS,"Python, Pandas, Statistics, ML",None,7.84,2019,Data Scientist
+BBA,MECH,"HTML, CSS, JavaScript, React",Azure,7.05,2022,Frontend Engineer
+MBA,ECE,"Deep Learning, TensorFlow, Python",Google,9.06,2019,AI Engineer
+BBA,EEE,"Deep Learning, TensorFlow, Python",Google,8.43,2021,AI Engineer
+MBA,AI,"aws, ml, python, ai","aws, ml, python, ai",6.38,2021,Cloud Engineer
+B.Tech,AI,"Excel, SQL, Power BI, Analytics",Azure,8.31,2019,Business Analyst
+B.Tech,CSE,"Deep Learning, TensorFlow, Python",Azure,7.36,2024,AI Engineer
+BBA,IT,"Testing, Selenium, Automation",Azure,8.08,2020,QA Engineer
+B.Tech,DS,"azure, power bi","azure, power bi",8.66,2021,Cloud Engineer
+MBA,DS,"HTML, CSS, JavaScript, React",Google,7.84,2019,Frontend Engineer
+MBA,EEE,"Python, Pandas, Statistics, ML",AWS,7.21,2022,Data Scientist
+BBA,AI,"Networking, Security, Linux, Python",Google,9.57,2023,Cyber Security Analyst
+BBA,MECH,"Python, Pandas, Statistics, ML",AWS,7.05,2022,Data Scientist
+B.Tech,AI,"Flutter, Android, iOS",Google,8.31,2019,Mobile App Developer
+BBA,AI,"Python, Pandas, Statistics, ML",Azure,6.15,2024,Data Scientist
+B.Tech,AI,"React, Node.js, MongoDB, SQL",Azure,8.31,2019,Full Stack Developer
+MBA,EEE,"HTML, CSS, JavaScript, React",AWS,7.21,2022,Frontend Engineer
+MBA,EEE,"Excel, SQL, Power BI, Analytics",AWS,7.21,2022,Business Analyst
+BBA,MECH,"Java, Spring, SQL, APIs",None,9.63,2023,Backend Engineer
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",None,8.69,2023,DevOps Engineer
+BBA,AI,"statistics, ml","statistics, ml",9.16,2019,ML Engineer
+B.Tech,ECE,"Excel, SQL, Power BI, Analytics",Azure,9.66,2024,Business Analyst
+BBA,AI,"java, ai","java, ai",7.89,2020,Software Developer
+B.Tech,DS,"HTML, CSS, JavaScript, React",AWS,9.49,2020,Frontend Engineer
+BBA,ECE,"Java, Spring, SQL, APIs",AWS,7.51,2020,Backend Engineer
+B.Tech,AI,"Deep Learning, TensorFlow, Python",Google,8.31,2019,AI Engineer
+MBA,EEE,"Excel, SQL, Power BI, Analytics",Google,7.72,2024,Business Analyst
+B.Tech,DS,"Deep Learning, TensorFlow, Python",Azure,9.49,2020,AI Engineer
+B.Tech,EEE,"HTML, CSS, JavaScript, React",Azure,9.21,2020,Frontend Engineer
+BBA,IT,"Python, Pandas, Statistics, ML",AWS,8.08,2020,Data Scientist
+MBA,MECH,"aws, power bi","aws, power bi",6.93,2022,Cloud Engineer
+BBA,IT,"azure, cloud","azure, cloud",9.8,2021,Cloud Engineer
+B.Tech,AI,"Deep Learning, TensorFlow, Python",Google,8.31,2019,AI Engineer
+BBA,ECE,"ai, java, power bi, sql","ai, java, power bi, sql",7.79,2022,Data Analyst
+BBA,MECH,"Flutter, Android, iOS",Azure,8.01,2022,Mobile App Developer
+BBA,ECE,"Testing, Selenium, Automation",Google,7.51,2020,QA Engineer
+BBA,EEE,"Networking, Security, Linux, Python",Google,6.26,2023,Cyber Security Analyst
+B.Tech,MECH,"Flutter, Android, iOS",None,6.07,2022,Mobile App Developer
+BBA,IT,"Networking, Security, Linux, Python",Google,9.8,2021,Cyber Security Analyst
+B.Tech,IT,"Testing, Selenium, Automation",AWS,6.95,2019,QA Engineer
+B.Tech,MECH,"AWS, Docker, Kubernetes, Linux",AWS,6.07,2022,DevOps Engineer
+BBA,AI,"AWS, Docker, Kubernetes, Linux",None,7.89,2020,DevOps Engineer
+B.Tech,CSE,"java, ai","java, ai",7.36,2024,Software Developer
+B.Tech,ECE,"Networking, Security, Linux, Python",Azure,7.01,2019,Cyber Security Analyst
+B.Tech,AI,"ml, cloud","ml, cloud",7.81,2022,Cloud Engineer
+B.Tech,MECH,"Excel, SQL, Power BI, Analytics",Google,6.07,2022,Business Analyst
+BBA,IT,"React, Node.js, MongoDB, SQL",AWS,8.85,2024,Full Stack Developer
+MBA,DS,"Testing, Selenium, Automation",None,7.84,2019,QA Engineer
+B.Tech,MECH,"Python, Pandas, Statistics, ML",None,6.07,2022,Data Scientist
+B.Tech,ECE,"Flutter, Android, iOS",None,8.99,2020,Mobile App Developer
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",Azure,9.21,2020,DevOps Engineer
+B.Tech,DS,"Java, Spring, SQL, APIs",None,8.15,2018,Backend Engineer
+B.Tech,ECE,"React, Node.js, MongoDB, SQL",None,9.66,2024,Full Stack Developer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",None,7.01,2019,Data Scientist
+MBA,DS,"Deep Learning, TensorFlow, Python",None,7.84,2019,AI Engineer
+BBA,ECE,"ai, python, statistics","ai, python, statistics",7.63,2018,Software Developer
+BBA,EEE,"React, Node.js, MongoDB, SQL",None,8.32,2024,Full Stack Developer
+BBA,EEE,"Java, Spring, SQL, APIs",None,6.26,2023,Backend Engineer
+B.Tech,DS,"aws, statistics","aws, statistics",8.59,2022,Cloud Engineer
+MBA,AI,"Deep Learning, TensorFlow, Python",Azure,8.85,2020,AI Engineer
+B.Tech,EEE,"HTML, CSS, JavaScript, React",AWS,8.69,2023,Frontend Engineer
+BBA,CSE,"AWS, Docker, Kubernetes, Linux",Google,8.57,2022,DevOps Engineer
+MBA,AI,"AWS, Docker, Kubernetes, Linux",Google,8.85,2020,DevOps Engineer
+B.Tech,IT,"Python, Pandas, Statistics, ML",AWS,6.95,2019,Data Scientist
+BBA,AI,"Java, Spring, SQL, APIs",Azure,6.15,2024,Backend Engineer
+B.Tech,MECH,"sql, c++, ai","sql, c++, ai",7.69,2019,Data Analyst
+B.Tech,MECH,"React, Node.js, MongoDB, SQL",AWS,6.07,2022,Full Stack Developer
+MBA,EEE,"excel, statistics","excel, statistics",7.21,2022,Data Analyst
+B.Tech,EEE,"Testing, Selenium, Automation",AWS,9.21,2020,QA Engineer
+MBA,DS,"Networking, Security, Linux, Python",Google,7.84,2019,Cyber Security Analyst
+MBA,EEE,"Deep Learning, TensorFlow, Python",None,6.78,2023,AI Engineer
+BBA,AI,"sql, power bi, c++","sql, power bi, c++",7.42,2022,Data Analyst
+BBA,IT,"java, cloud, ml","java, cloud, ml",8.08,2020,ML Engineer
+B.Tech,CSE,"Python, Pandas, Statistics, ML",AWS,7.36,2024,Data Scientist
+BBA,IT,"Networking, Security, Linux, Python",AWS,8.19,2019,Cyber Security Analyst
+MBA,DS,"Excel, SQL, Power BI, Analytics",AWS,7.84,2019,Business Analyst
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+BBA,MECH,"statistics, power bi, ml, aws","statistics, power bi, ml, aws",9.66,2022,ML Engineer
+BBA,ECE,"HTML, CSS, JavaScript, React",None,7.51,2020,Frontend Engineer
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,MECH,"HTML, CSS, JavaScript, React",Google,6.07,2022,Frontend Engineer
+B.Tech,ECE,"Networking, Security, Linux, Python",None,7.6,2021,Cyber Security Analyst
+BBA,ECE,"React, Node.js, MongoDB, SQL",None,6.62,2021,Full Stack Developer
+BBA,MECH,"React, Node.js, MongoDB, SQL",None,7.05,2022,Full Stack Developer
+BBA,ECE,"Flutter, Android, iOS",None,6.62,2021,Mobile App Developer
+MBA,DS,"sql, azure, statistics","sql, azure, statistics",7.12,2024,Cloud Engineer
+MBA,DS,"java, ai, statistics","java, ai, statistics",7.84,2019,Software Developer
+BBA,IT,"Flutter, Android, iOS",Google,6.23,2023,Mobile App Developer
+BBA,EEE,"AWS, Docker, Kubernetes, Linux",Google,6.26,2023,DevOps Engineer
+BBA,EEE,"Flutter, Android, iOS",None,8.32,2024,Mobile App Developer
+B.Tech,IT,"HTML, CSS, JavaScript, React",AWS,9.66,2020,Frontend Engineer
+BBA,MECH,"Deep Learning, TensorFlow, Python",AWS,7.05,2022,AI Engineer
+BBA,CSE,"AWS, Docker, Kubernetes, Linux",Google,8.57,2022,DevOps Engineer
+BBA,EEE,"React, Node.js, MongoDB, SQL",AWS,6.26,2023,Full Stack Developer
+B.Tech,CSE,"Testing, Selenium, Automation",None,7.36,2024,QA Engineer
+B.Tech,EEE,"Networking, Security, Linux, Python",AWS,9.21,2020,Cyber Security Analyst
+BBA,EEE,"Deep Learning, TensorFlow, Python",Azure,8.32,2024,AI Engineer
+MBA,EEE,"ai, sql","ai, sql",6.88,2023,Data Analyst
+BBA,IT,"AWS, Docker, Kubernetes, Linux",None,6.23,2023,DevOps Engineer
+B.Tech,DS,"Excel, SQL, Power BI, Analytics",Azure,9.49,2020,Business Analyst
+MBA,EEE,"Networking, Security, Linux, Python",Azure,7.72,2024,Cyber Security Analyst
+B.Tech,IT,"ml, azure","ml, azure",7.7,2021,Cloud Engineer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",Azure,9.66,2024,Data Scientist
+BBA,AI,"python, java, ai","python, java, ai",6.15,2024,Software Developer
+B.Tech,ECE,"Python, Pandas, Statistics, ML",AWS,8.99,2020,Data Scientist
+BBA,IT,"HTML, CSS, JavaScript, React",Google,9.8,2021,Frontend Engineer
+BBA,DS,"python, excel, c++","python, excel, c++",7.17,2020,Data Analyst
+MBA,MECH,"Testing, Selenium, Automation",Google,6.55,2022,QA Engineer
+B.Tech,CSE,"sql, python","sql, python",8.69,2018,Data Analyst
+MBA,DS,"Flutter, Android, iOS",AWS,7.84,2019,Mobile App Developer
+BBA,MECH,"Excel, SQL, Power BI, Analytics",Azure,8.01,2022,Business Analyst
+B.Tech,ECE,"Flutter, Android, iOS",AWS,7.6,2021,Mobile App Developer
+BBA,IT,"Java, Spring, SQL, APIs",None,6.23,2023,Backend Engineer
+B.Tech,EEE,"Python, Pandas, Statistics, ML",AWS,9.21,2020,Data Scientist
+B.Tech,CSE,"Java, Spring, SQL, APIs",AWS,7.36,2024,Backend Engineer
+B.Tech,EEE,"AWS, Docker, Kubernetes, Linux",Azure,9.21,2020,DevOps Engineer
+B.Tech,IT,"sql, java","sql, java",9.66,2020,Data Analyst
+MBA,DS,"power bi, aws, sql, cloud","power bi, aws, sql, cloud",9.01,2022,Cloud Engineer
+MBA,DS,"AWS, Docker, Kubernetes, Linux",AWS,7.84,2019,DevOps Engineer
+MBA,DS,"Excel, SQL, Power BI, Analytics",Azure,7.84,2019,Business Analyst
+BBA,AI,"excel, ml","excel, ml",9.15,2020,ML Engineer
+BBA,EEE,"Deep Learning, TensorFlow, Python",Azure,6.26,2023,AI Engineer
+B.Tech,DS,"Flutter, Android, iOS",Google,9.49,2020,Mobile App Developer
+BBA,IT,"Java, Spring, SQL, APIs",Azure,9.8,2021,Backend Engineer
+MBA,DS,"Java, Spring, SQL, APIs",None,7.84,2019,Backend Engineer
+B.Tech,IT,"Networking, Security, Linux, Python",Azure,9.66,2020,Cyber Security Analyst
+BBA,IT,"AWS, Docker, Kubernetes, Linux",AWS,8.85,2024,DevOps Engineer
+B.Tech,ECE,"Java, Spring, SQL, APIs",None,8.99,2020,Backend Engineer
